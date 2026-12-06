@@ -47,7 +47,10 @@ A collection of Python lab experiments, practical implementations, and mini-proj
 ## 🛠️ Technologies & Libraries Used
 * **Language:** Python 3
 * **Scientific Computing & DSP:** `NumPy`, `SciPy`
-* **Visualization:** `Matplotlib`
+* **Data Visualization:** `Matplotlib`
+* **Image Processing & QR Codes:** `Pillow (PIL)`, `qrcode`
+* **Cryptography & Security:** `cryptography`, `hashlib`
+* **Standard Library Modules:** `math`, `random`, `calendar`, `os`
 * **Environment:** Python Scripts (`.py`) & Jupyter Notebook (`.ipynb`)
 
 ---
